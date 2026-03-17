@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АвтоПейнтНовосибирск</title>
+    <link href="templatemo-3d-coverflow.css" rel="stylesheet">
+
+
+
+
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <a href="#home" class="logo-container">
+            <div class="logo">
+                <!-- Вместо svg - ваше лого -->
+                <img src="images/autopaint.jpg" alt="AutoPaint" style="height: 70px; width: auto; border-radius: 15px;">
+            </div>
+
+        </a>
+
+        <nav class="main-menu" id="mainMenu">
+            <a href="#home" class="menu-item active">Домой</a>
+            <a href="#about" class="menu-item">О Нас</a>
+            <a href="#contact" class="menu-item">Контакты</a>
+        </nav>
+
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="section">
+        <div class="coverflow-wrapper">
+            <div class="info">
+                <h2 id="current-title">Mountain Landscape</h2>
+                <p id="current-description">Majestic peaks covered in snow during golden hour</p>
+            </div>
+
+            <div class="coverflow-container" tabindex="0">
+                <div class="coverflow" id="coverflow">
+                    <div class="coverflow-item" data-index="0">
+                        <div class="cover image-loading">
+                            <img src="images/IMG20220121094536.jpg" alt="Покраска авто" loading="lazy">
+                        </div>
+                        <div class="reflection"></div>
+                    </div>
+                    <div class="coverflow-item" data-index="1">
+                        <div class="cover image-loading">
+                            <img src="images/45188.jpg" alt="Forest Path" loading="lazy">
+                        </div>
+                        <div class="reflection"></div>
+                    </div>
+                    <div class="coverflow-item" data-index="2">
+                        <div class="cover image-loading">
+                            <img src="images/kart6.jpg" alt="Lake Reflection" loading="lazy">
+                        </div>
+                        <div class="reflection"></div>
+                    </div>
+                    <div class="coverflow-item" data-index="3">
+                        <div class="cover image-loading">
+                            <img src="images/1000002358.jpg" alt="Ocean Sunset" loading="lazy">
+                        </div>
+                        <div class="reflection"></div>
+                    </div>
+                    <div class="coverflow-item" data-index="4">
+                        <div class="cover image-loading">
+                            <img src="images/kart3.jpg" alt="Desert Dunes" loading="lazy">
+                        </div>
+                        <div class="reflection"></div>
+                    </div>
+                    <div class="coverflow-item" data-index="5">
+                        <div class="cover image-loading">
+                            <img src="images/IMG-20240222-WA0022.jpg" alt="Starry Night" loading="lazy">
+                        </div>
+                        <div class="reflection"></div>
+                    </div>
+                    <div class="coverflow-item" data-index="6">
+                        <div class="cover image-loading">
+                            <img src="images/IMG-20240222-WA0029.jpg" alt="Waterfall" loading="lazy">
+                        </div>
+                        <div class="reflection"></div>
+                    </div>
+                </div>
+
+                <button class="nav-button prev" onclick="navigate(-1)">‹</button>
+                <button class="nav-button next" onclick="navigate(1)">›</button>
+
+                <div class="dots-container" id="dots"></div>
+
+                <!-- Play/Pause Button -->
+                <button class="play-pause-button" id="playPauseBtn" onclick="toggleAutoplay()">
+                    <span class="play-icon">▶</span>
+                    <span class="pause-icon" style="display: none;">❚❚</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="about-content">
+            <div class="about-header">
+                <h2>AutoPaint</h2>
+
+            </div>
+
+            <div class="about-main">
+                <div class="about-visual">
+                    <div class="showcase-display">
+                        <div class="showcase-main">
+                            <div class="corner-decoration top-left"></div>
+                            <div class="corner-decoration bottom-right"></div>
+
+                            <div class="showcase-logo">
+                                <img src="images/зеркало.jpg" alt="AutoPaint Logo" style="width: 230px; height: auto;">
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-info">
+                    <h3>Преображение начинается с нас</h3>
+                    <p>AutoPaint — это профессиональная мастерская по покраске автомобилей и ремонту бамперов в
+                        Новосибирске. Мы превращаем битые, царапанные и выцветшие машины в автомобили, которые выглядят
+                        только что с конвейера.</p>
+
+                    <p>Наш подход прост: мы не прячем дефекты — мы их полностью устраняем. Современное оборудование,
+                        качественные материалы и опыт мастеров позволяют добиваться идеального результата даже в самых
+                        сложных случаях.</p>
+
+                    <h4>Почему выбирают AutoPaint:</h4>
+                    <ul class="feature-list">
+                        <li>✅ Ремонт бамперов любой сложности — от мелких сколов до серьёзных трещин</li>
+                        <li>✅ Полная или локальная покраска — платите только за то, что нужно</li>
+                        <li>✅ Полировка кузова и удаление царапин без покраски</li>
+                        <li>✅ Работаем со всеми типами кузова и любыми марками авто</li>
+                    </ul>
+
+                    <p
+                        style="margin-top: 25px; font-style: italic; color: #aaa; border-left: 3px solid #667eea; padding-left: 20px;">
+                        "Мы не просто красим — мы дарим автомобилям вторую жизнь. Доверьте цвет профессионалам"
+                    </p>
+                </div>
+                <div class="stats-section">
+                    <div class="stat-item">
+                        <div class="stat-number">1-5</div>
+                        <div class="stat-label">Дня на ремонт бампера</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10-15</div>
+                        <div class="stat-label">Дней на полную покраску</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Цветов в каталоге</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Довольных клиентов</div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="contact-content">
+            <div class="contact-header">
+                <h2>Контакты и соц.сети</h2>
+
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info-section">
+                    <h3>Для записи Вам сюда</h3>
+                    <p>Обратитесь по номеру телефона или напишите нам сообщение в VK
+                    </p>
+
+
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Контакты</h4>
+                            <p>+77777777777</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Адрес</h4>
+                            <p>Адрес</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24">
+                            <path
+                                d="M15.684 0H8.316C2.755 0 0 2.755 0 8.316v7.368C0 21.245 2.755 24 8.316 24h7.368C21.245 24 24 21.245 24 15.684V8.316C24 2.755 21.245 0 15.684 0zm3.612 17.124h-1.725c-.66 0-.864-.516-2.052-1.704-1.032-1.032-1.488-1.164-1.74-1.164-.36 0-.468.108-.468.66v1.608c0 .468-.156.72-1.344.72-1.98 0-4.164-1.224-5.712-3.492-2.328-3.18-2.964-5.556-2.964-6.048 0-.276.108-.528.66-.528h1.74c.492 0 .684.216.876.72.96 2.52 2.568 4.728 3.228 4.728.252 0 .36-.108.36-.708V9.84c-.084-1.272-.744-1.38-.744-1.836 0-.216.18-.432.468-.432h2.736c.396 0 .54.204.54.648v3.492c0 .396.168.54.264.54.228 0 .408-.144.816-.552 1.188-1.344 2.04-3.42 2.04-3.42.108-.276.3-.48.78-.48h1.74c.528 0 .648.276.528.66-.216 1.008-2.34 4.044-2.34 4.044-.18.3-.252.444 0 .78.18.264.78.768 1.176 1.236.72.84 1.272 1.548 1.416 2.016.144.48 0 .864-.66.864z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Мы ВКонтакте</h4>
+                        <p><a href="https://vk.com/" target="_blank" rel="noopener noreferrer"
+                                style="color: #0077ff; text-decoration: none;">vk.com/autopaint13</a></p>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-copyright">
+                © 2026 AutoPaint.Все права защищены.
+
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Scroll to top button -->
+    <div class="scroll-to-top" id="scrollToTop">
+        <span>↑</span>
+    </div>
+
+    <script src="templatemo-3d-coverflow-scripts.js"></script>
+
+</body>
+
+</html>
